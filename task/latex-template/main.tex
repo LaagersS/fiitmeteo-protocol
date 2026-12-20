@@ -1,0 +1,48 @@
+% Kompilácia: latexmk main.tex
+\documentclass[12pt,a4paper]{article}
+\input{template/pks.tex}
+
+\pkssetup{
+  title={Názov práce},
+  subject={Počítačové a komunikačné siete},
+  author={Meno Priezvisko},
+  ais-id={xxxxxx},
+  supervisor={Meno Priezvisko},
+  class-time={Deň xx:xx -- xx:xx},
+  font={auto}, % Alternatívy: Tinos, Liberation Serif, Times New Roman (ak je nainštalované).
+}
+
+\begin{document}
+\pksdocument
+
+% Dokumentácia má byť stručná, prehľadná a bez zbytočnej vaty.
+% Pri prvom odovzdaní spracujte časti požadované pre JSON PoC. Pri finálnom odovzdaní dokumentáciu doplňte o binárny formát, Lua dissector, výsledky merania a ďalšie požadované náležitosti.
+
+% Nasledujúca štruktúra je odporúčaná. Kapitoly môžete premenovať, spojiť alebo usporiadať inak, ak dokumentácia obsahuje všetky povinné náležitosti zadania. Pred odovzdaním nahraďte túto osnovu skutočným obsahom dokumentácie.
+\section{Úvod a architektúra riešenia}
+
+\section{Návrh protokolu}
+
+\subsection{Typy správ a ich formát}
+
+\subsubsection{Príklad správy}
+
+\section{Implementácia servera a testovacieho programu}
+
+\section{Sekvenčné diagramy a overenie UAT}
+
+% Obrázky a diagramy musia byť čitateľné a bez zbytočných prvkov. Na obrázky odkazujte aj v texte (obrázok~\ref{fig:ukazka}).
+% Obdĺžnik môžete nahradiť napríklad \includegraphics[width=\linewidth]{diagram.png}.
+\begin{figure}[htbp]
+\centering
+{\color{cyan}\rule{\linewidth}{45mm}}
+\caption{Ukážkový obrázok -- nahraďte vlastným diagramom.}
+\label{fig:ukazka}
+\end{figure}
+
+\section{Meranie efektivity protokolu}
+
+\section{Zhodnotenie riešenia}
+
+\section{Príloha A}
+\end{document}
