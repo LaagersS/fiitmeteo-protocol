@@ -42,6 +42,12 @@ code/
 ├── server.py            # UDP server
 ├── tester.py            # emulates the sensors
 └── fiitmeteo.lua        # Wireshark dissector
+task/
+├── PKS_ZADANIE26.pdf      # assignment (Slovak)
+├── PKS_ZADANIE26_UKR.pdf  # assignment (Ukrainian translation)
+├── PKS-template-2627.docx # documentation template (Word)
+└── latex-template/        # documentation template (LaTeX / Typst)
+doc.pdf                    # final project documentation (Slovak)
 ```
 
 ## Protocol
